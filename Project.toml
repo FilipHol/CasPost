@@ -1,0 +1,33 @@
+name = "CasPost"
+uuid = "0462472f-2d16-41ea-94a2-c34588574a64"
+version = "0.5.0"
+authors = ["FilipHol"]
+
+[deps]
+PrecompileTools = "aea7be01-6a6a-4083-8856-8a6e6704d82a"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+Zlib_jll = "83775a58-1f1d-513f-b197-d71354ab007a"
+
+[weakdeps]
+CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
+HDF5 = "f67ccb44-e63f-5c2f-98bd-6dc0ccc4ba2f"
+
+[extensions]
+CasPostHDF5Ext = "HDF5"
+CasPostMakieExt = "CairoMakie"
+
+[compat]
+CairoMakie = "0.15"
+HDF5 = "0.17"
+PrecompileTools = "1"
+Printf = "1"
+Zlib_jll = "1"
+julia = "1.10"
+
+[extras]
+CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
+HDF5 = "f67ccb44-e63f-5c2f-98bd-6dc0ccc4ba2f"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["CairoMakie", "HDF5", "Test"]

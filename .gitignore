@@ -1,0 +1,17 @@
+# Julia: environments are resolved by each user, packages don't commit a Manifest
+Manifest.toml
+Manifest-v*.toml
+
+# local editor / assistant settings
+.claude/
+.vscode/
+.idea/
+
+# output of the example scripts
+examples/data/
+examples/output/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

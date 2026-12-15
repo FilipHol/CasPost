@@ -1,0 +1,4 @@
+# Store text files with LF line endings in the repository
+* text=auto
+# Shell scripts run on Linux (MetaCentrum): keep LF also in Windows checkouts
+*.sh text eol=lf
